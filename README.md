@@ -25,15 +25,11 @@
 ---
 
 ### ✨ A little about me
-
-- 🔭 Currently working on **agentic AI tooling**, MCP servers, and developer workflows
-- 📚 Passionate about **documentation and developer experience**: good docs and smooth tooling make teams faster
-- 🌱 Currently learning **how to make AI agents genuinely useful (and safe) in enterprise settings**
-- 💬 Ask me about **TypeScript, AWS, CI/CD, docs, and building AI-powered tools**
-- 🤝 Always happy to collaborate on **developer experience and automation**
-- 📫 How to reach me: **[LinkedIn](https://www.linkedin.com/in/sejalmehra)**
-- 😄 Pronouns: **she/her/hers**
-- ✈️ Fun fact: **I love to travel**
+ 
+- 🔭 **Building:** MCP servers and agentic tooling for developer workflows
+- 🌱 **Learning:** how to make AI agents useful *and* safe in enterprise settings
+- 📚 **Passionate about:** documentation and developer experience, because good docs and smooth tooling make teams faster
+- 🤝 **Open to:** collaborating on developer experience, automation, and AI tooling
 
 ---
 
