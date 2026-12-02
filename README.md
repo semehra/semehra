@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/semehra">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=3178C6&center=true&vCenter=true&width=640&height=45&lines=Senior+Software+Engineer+%40+Moody%27s+Analytics;Building+agentic+AI+tooling+%F0%9F%A4%96;Obsessed+with+great+docs+%26+developer+experience+%F0%9F%93%9A;Always+planning+the+next+trip+%E2%9C%88%EF%B8%8F" alt="Senior Software Engineer at Moody's Analytics building agentic AI tooling, with a focus on documentation and developer experience" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=3178C6&center=true&vCenter=true&width=640&height=45&lines=Senior+Software+Engineer+%40+Moody%27s+Analytics;Building+agentic+AI+tooling+%F0%9F%A4%96;Docs+%26+dev+experience+nerd+%F0%9F%93%9A;Always+planning+the+next+trip+%E2%9C%88%EF%B8%8F" alt="Senior Software Engineer at Moody's Analytics building agentic AI tooling, with a focus on documentation and developer experience" />
   </a>
 </p>
 
